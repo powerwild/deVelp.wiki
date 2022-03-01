@@ -14,7 +14,7 @@ deVelp is yelp for developers!
 ## Features:
 ### 1 Developer Page (CRUD)
 
-### 2. Reviews (CRUD)
+### 2. Reviews and ratings (CRUD)
 
 ### 3. Search
 
