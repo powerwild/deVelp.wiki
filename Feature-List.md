@@ -17,3 +17,5 @@ deVelp is yelp for developers!
 ### 3. Search
 
 ### 4. Map
+
+### 5. User Profile Page (Bonus)
