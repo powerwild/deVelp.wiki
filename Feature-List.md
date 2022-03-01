@@ -1,6 +1,6 @@
 deVelp is yelp for developers!
 
-## Required
+## Required:
 
 ### Account creation and logins
  * users can sign up, log in, and log out
