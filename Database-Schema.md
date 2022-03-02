@@ -1,0 +1,33 @@
+# Users
+| column name    | data type      |  details         |
+|----------------|----------------|------------------|
+| id             | integer        | not null, PK     |
+| username       | string(25)     | not null, unique |
+| email          | string(255)    | not null, unique |
+| hashedPassword | binary string  | not null         |
+| createdAt      | datetime       | not null         |
+| updatedAt      | datetime       | not null         |
+
+
+# Developers
+| column name | data type |  details               |
+|-------------|-----------|------------------------|
+| id          | integer   | not null, PK           |
+| name        | text      | not null               |
+| userId      | integer   | not null, FK(User)     |
+| latitude    | integer   | not null               |
+| longitude   | integer   | not null               |
+| createdAt   | datetime  | not null               |
+| updatedAt   | datetime  | not null               |
+
+
+# Reviews
+| column name | data type |  details               |
+|-------------|-----------|------------------------|
+| id          | integer   | not null, PK           |
+| body        | text      | not null               |
+| userId      | integer   | not null, FK(User)     |
+| developerId | integer   | not null, FK(Developer)|
+| rating      | integer   | not null               |
+| createdAt   | datetime  | not null               |
+| updatedAt   | datetime  | not null               |
