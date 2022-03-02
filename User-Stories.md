@@ -31,6 +31,7 @@
     * I can log out of my account and be redirected to a page displaying featured game recommendations.
       * So that I can easily log out to keep my information secure.
 
+## DEVS
 ### Developer Profile
 * As a logged in user I want to be able to create a developer profile
   * When I'm on the /developer/:id page:
