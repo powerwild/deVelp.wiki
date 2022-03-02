@@ -1,5 +1,3 @@
-User stories!
-
 ## Users
 
 ### Sign Up
