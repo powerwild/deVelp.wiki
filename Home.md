@@ -2,6 +2,9 @@ Welcome to the deVelp wiki!
 
 Yelp for Developers
 
+## [Database Schema ](https://github.com/powerwild/deVelp/wiki/Database-Schema)
+Database Schema
+
 ## [Feature List ](https://github.com/powerwild/deVelp/wiki/Feature-List)
 List of features needed for MVP 
 
