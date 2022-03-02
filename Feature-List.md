@@ -2,7 +2,7 @@ deVelp is yelp for developers!
 
 ## Required:
 
-### Account Signup, Login, and Demo User
+### User Authentication
  * Users can sign up, log in, and log out
  * Users can use a demo log in for trial
  * Users can't use features without logging in
