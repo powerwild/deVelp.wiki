@@ -11,7 +11,7 @@ deVelp is yelp for developers!
  * Hosting on Heroku via docker
 
 ## Features:
-### 1 Developer Page (CRUD)
+### 1. Developer Page (CRUD)
  * Logged in user can create a developer page
  * Logged in user can update their developer page
  * Logged in user can delete their developer page
