@@ -33,6 +33,24 @@
 
 ## DEVS
 ### Developer Profile
+#### Create
 * As a logged in user I want to be able to create a developer profile
-  * When I'm on the /developer/:id page:
-    *
+  * When I'm making a developer profile:
+    * I want to be able to fill out my information
+      * So that I will be listed as a developer and be reviewable by other users
+
+#### Read
+* As a logged in user I would like to be able to view other users' developer pages:
+  * So that I may view their information and review them
+    
+#### Update
+* As a developer:
+  * I would like to be able 
+
+
+
+## SEARCH
+
+
+
+
