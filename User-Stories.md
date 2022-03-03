@@ -57,6 +57,28 @@
   * I would like to be able to delete my developer profile by clicking the delete button located on my profile:
    * So that I will no longer be listed as a viewable/searchable developer
 
+## REVIEWS
+#### Create
+* As a logged in user I want to be able to rate and review a developer
+  * So that the review is posted to the developer page
+  * So that the developer rating is updated to include the rating I gave
+
+#### Read
+* As a logged in user:
+  * I would like to be able to view developers' reviews and ratings:
+    * So that I may view individual reviews and ratings
+    * So that I may view the average rating of a developer
+    
+#### Update
+* As a logged in developer:
+  * I would like to be able to update my information by clicking the edit button located on my profile:
+   * So that my updated information will be displayed to other users
+
+#### Delete
+* As a logged in developer:
+  * I would like to be able to delete my developer profile by clicking the delete button located on my profile:
+   * So that I will no longer be listed as a viewable/searchable developer
+
 ## Search 
 As a logged in user I want to be able to search by city, state, and developer skills
   * So that I can filter developer options easily
