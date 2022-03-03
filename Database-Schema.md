@@ -14,6 +14,7 @@
 |-------------|-----------|------------------------|
 | id          | integer   | not null, PK           |
 | name        | text      | not null               |
+| icon        | string    | not null               |
 | userId      | integer   | not null, FK(User)     |
 | city        | string    | not null               |
 | state       | string    | not null               |
@@ -31,3 +32,20 @@
 | rating      | integer   | not null               |
 | createdAt   | datetime  | not null               |
 | updatedAt   | datetime  | not null               |
+
+
+# Skills
+| column name | data type |  details               |
+|-------------|-----------|------------------------|
+| id          | integer   | not null, PK           |
+| name        | text      | not null               |
+| createdAt   | datetime  | not null               |
+| updatedAt   | datetime  | not null               |
+
+# DevSkills
+| column name | data type |  details                   |
+|-------------|-----------|----------------------------|
+| developerId | integer   | not null, PK, FK(Developer |
+| skillId     | integer   | not null, PK, FK(Skill)    |
+| createdAt   | datetime  | not null                   |
+| updatedAt   | datetime  | not null                   |
