@@ -57,6 +57,7 @@ _**Destroy**_
    * So that I will no longer be listed as a viewable/searchable developer
 
 ## REVIEWS
+### Developer Reviews and Ratings
 _**Create**_
 * As a logged in user I want to be able to rate and review a developer
   * So that the review is posted to the developer page
