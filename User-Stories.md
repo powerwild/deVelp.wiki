@@ -80,12 +80,12 @@ _**Destroy**_
     * So that my review is no longer displayed on the developer's page
     * So that my rating is no longer reflected in the developer's average rating
 
-## Search 
+## SEARCH 
 * As a logged in user I want to be able to search by city, state, and developer skills
   * So that I may see a list of developers based on my criteria
   * So that I may visit the profiles of developers based on my criteria
 
-## Map
+## MAP
 * As a logged in user I want to be able to view developers location on the integrated google maps
   * So that I may see all developers in a particular area 
   * So that I may visit the profiles of developers by clicking on their names
