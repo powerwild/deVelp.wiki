@@ -33,7 +33,7 @@
 
 ## DEVS
 ### Developer Profile
-#### Create
+_**Create**_
 * As a logged in user I want to be able to create a developer profile
   * When I'm making a developer profile:
     * I want to be able to fill out my information
