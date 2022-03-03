@@ -13,7 +13,7 @@
 | column name | data type |  details               |
 |-------------|-----------|------------------------|
 | id          | integer   | not null, PK           |
-| name        | text      | not null               |
+| name        | string    | not null               |
 | icon        | string    | not null               |
 | bio         | text      | not null               |
 | userId      | integer   | not null, FK(User)     |
