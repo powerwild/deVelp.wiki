@@ -10,3 +10,6 @@ List of features needed for MVP
 
 ## [User Stories ](https://github.com/powerwild/deVelp/wiki/User-Stories)
 Description of features from a user perspective 
+
+## [Routes ](https://github.com/powerwild/deVelp/wiki/Routes)
+Frontend and backend routes
