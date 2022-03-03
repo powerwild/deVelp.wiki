@@ -40,16 +40,30 @@
       * So that I will be listed as a developer and be reviewable by other users
 
 #### Read
-* As a logged in user I would like to be able to view other users' developer pages:
-  * So that I may view their information and review them
+* As a logged in user:
+  * I would like to be able to view all developers:
+    * So that I may view their information, reviews, and ratings
+* As a logged in developer:
+  * I would like to be able to view my developer page
+    * So that I can view my information, reviews, and rating
     
 #### Update
-* As a developer:
-  * I would like to be able 
+* As a logged in developer:
+  * I would like to be able to update my information by clicking the edit button located on my profile:
+   * So that my updated information will be displayed to other users
 
+#### Delete
+* As a logged in developer:
+  * I would like to be able to delete my developer profile by clicking the delete button located on my profile:
+   * So that I will no longer be listed as a viewable/searchable developer
 
+## Search 
+As a logged in user I want to be able to search by city, state, and developer skills
+  * So that I can filter developer options easily
 
-## SEARCH
+## Map
+As a logged in user I want to be able to view developers location on the integrated google maps
+  * So that I can find peace and tranquility in my life knowing that I'm surrounded by such highly rated professionals
 
 
 
