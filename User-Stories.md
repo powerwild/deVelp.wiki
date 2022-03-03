@@ -58,34 +58,39 @@ _**Destroy**_
    * So that I will no longer be listed as a viewable/searchable developer
 
 ## REVIEWS
-#### Create
+_**Create**_
 * As a logged in user I want to be able to rate and review a developer
   * So that the review is posted to the developer page
   * So that the developer rating is updated to include the rating I gave
 
-#### Read
+_**Read**_
 * As a logged in user:
   * I would like to be able to view developers' reviews and ratings:
     * So that I may view individual reviews and ratings
     * So that I may view the average rating of a developer
     
-#### Update
-* As a logged in developer:
-  * I would like to be able to update my information by clicking the edit button located on my profile:
-   * So that my updated information will be displayed to other users
+_**Update**_
+* As a logged in user:
+  * I would like to be able to update a review and rating by clicking the edit button:
+    * So that my updated review and rating is displayed on the developer's page
+    * So that my updated rating is reflected in the developer's average rating
 
-#### Delete
-* As a logged in developer:
-  * I would like to be able to delete my developer profile by clicking the delete button located on my profile:
-   * So that I will no longer be listed as a viewable/searchable developer
+_**Destroy**_
+* As a logged in user:
+  * I would like to be able to delete my review and rating:
+    * So that my review is no longer displayed on the developer's page
+    * So that my rating is no longer reflected in the developer's average rating
 
 ## Search 
-As a logged in user I want to be able to search by city, state, and developer skills
-  * So that I can filter developer options easily
+* As a logged in user I want to be able to search by city, state, and developer skills
+  * So that I may see a list of developers based on my criteria
+  * So that I may visit the profiles of developers based on my criteria
 
 ## Map
-As a logged in user I want to be able to view developers location on the integrated google maps
-  * So that I can find peace and tranquility in my life knowing that I'm surrounded by such highly rated professionals
+* As a logged in user I want to be able to view developers location on the integrated google maps
+  * So that I may see all developers in a particular area 
+  * So that I may visit the profiles of developers by clicking on their names
+
 
 
 
