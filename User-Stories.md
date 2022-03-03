@@ -39,7 +39,7 @@ _**Create**_
     * I want to be able to fill out my information
       * So that I will be listed as a developer and be reviewable by other users
 
-#### Read
+_**Read**_
 * As a logged in user:
   * I would like to be able to view all developers:
     * So that I may view their information, reviews, and ratings
@@ -47,12 +47,12 @@ _**Create**_
   * I would like to be able to view my developer page
     * So that I can view my information, reviews, and rating
     
-#### Update
+_**Update**_
 * As a logged in developer:
   * I would like to be able to update my information by clicking the edit button located on my profile:
    * So that my updated information will be displayed to other users
 
-#### Delete
+_**Destroy**_
 * As a logged in developer:
   * I would like to be able to delete my developer profile by clicking the delete button located on my profile:
    * So that I will no longer be listed as a viewable/searchable developer
