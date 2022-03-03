@@ -15,8 +15,8 @@
 | id          | integer   | not null, PK           |
 | name        | text      | not null               |
 | userId      | integer   | not null, FK(User)     |
-| latitude    | integer   | not null               |
-| longitude   | integer   | not null               |
+| city        | string    | not null               |
+| state       | string    | not null               |
 | createdAt   | datetime  | not null               |
 | updatedAt   | datetime  | not null               |
 
