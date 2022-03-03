@@ -15,6 +15,7 @@
 | id          | integer   | not null, PK           |
 | name        | text      | not null               |
 | icon        | string    | not null               |
+| bio         | text      | not null               |
 | userId      | integer   | not null, FK(User)     |
 | city        | string    | not null               |
 | state       | string    | not null               |
