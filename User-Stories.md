@@ -8,8 +8,6 @@
   * When I enter invalid data on the sign-up form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
     * So that I can try again without needing to refill forms I entered valid data into.
-
-
 ### Login
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
   * When I'm on the /login page:
@@ -19,7 +17,6 @@
   * When I enter invalid data on the login form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
       * So that I can try again without needing to refill forms I entered valid data into.
-
 ### Demo User
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
   * When I'm on either the /signup or /login pages:
@@ -30,6 +27,7 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying featured game recommendations.
       * So that I can easily log out to keep my information secure.
+
 
 ## DEVS
 ### Developer Profile
@@ -56,6 +54,7 @@ _**Destroy**_
   * I would like to be able to delete my developer profile by clicking the delete button located on my profile:
    * So that I will no longer be listed as a viewable/searchable developer
 
+
 ## REVIEWS
 ### Developer Reviews and Ratings
 _**Create**_
@@ -81,11 +80,13 @@ _**Destroy**_
     * So that my review is no longer displayed on the developer's page
     * So that my rating is no longer reflected in the developer's average rating
 
+
 ## SEARCH
 ### Search Feature 
 * As a logged in user I want to be able to search by city, state, and developer skills
   * So that I may see a list of developers based on my criteria
   * So that I may visit the profiles of developers based on my criteria
+
 
 ## MAP
 ### Integrated Map Feature
