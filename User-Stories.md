@@ -35,9 +35,8 @@
 ### Developer Profile
 _**Create**_
 * As a logged in user I want to be able to create a developer profile
-  * When I'm making a developer profile:
-    * I want to be able to fill out my information
-      * So that I will be listed as a developer and be reviewable by other users
+  * So that I can add my information and be listed as a developer
+      * So that my developer page will be viewable and reviewable by other logged in users
 
 _**Read**_
 * As a logged in user:
