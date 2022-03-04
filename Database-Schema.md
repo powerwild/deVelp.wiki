@@ -6,7 +6,7 @@
 | id             | integer        | not null, PK     |
 | username       | string(25)     | not null, unique |
 | email          | string(255)    | not null, unique |
-| hashedPassword | binary string  | not null         |
+| hashed_password | binary string  | not null         |
 | createdAt      | datetime       | not null         |
 | updatedAt      | datetime       | not null         |
 
