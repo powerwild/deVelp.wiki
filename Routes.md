@@ -2,6 +2,7 @@
 * '/'
 * '/developers'
 * '/developers/:id'
+* Non-existant URL
 
 ## Backend Routes
 ### Users
