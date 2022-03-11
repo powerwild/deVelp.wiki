@@ -9,6 +9,7 @@
 * '/users/signup'
 * '/users/login'
 * '/users/logout'
+* '/users/unauthorized'
 ### Developers
 * '/developers/  [get, post]'
 * '/developers/:developerId  [get]'
