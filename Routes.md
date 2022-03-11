@@ -2,7 +2,7 @@
 * '/'
 * '/developers'
 * '/developers/:id'
-* Non-existent URL
+* '/search/:params'
 
 ## Backend Routes
 ### Users
@@ -10,12 +10,12 @@
 * '/users/login'
 * '/users/logout'
 ### Developers
-* '/developers/[get, post]'
-* '/developers/:id/[update, delete]'
+* '/developers/  [get, post]'
+* '/developers/:developerId  [get]'
+* '/developers/:developerId  [update, delete]'
 ### Reviews
-* '/reviews/[get, post]'
-* '/review/:id/[update, delete]
+* '/reviews/:developerId  [get]'
+* '/reviews/:developerId  [post]'
+* '/review/:reviewId  [update, delete]
 ### Skills
-* '/skills'
-### Search
-* '/search'
+* '/skills  [get]'
