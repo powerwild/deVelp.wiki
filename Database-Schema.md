@@ -3,8 +3,8 @@
 | column name    | data type      |  details         |
 |----------------|----------------|------------------|
 | id             | integer        | not null, PK     |
-| username       | string(25)     | not null, unique |
-| email          | string(255)    | not null, unique |
+| username       | string(50)     | not null, unique |
+| email          | string(100)    | not null, unique |
 | hashed_password | binary string  | not null         |
 | createdAt      | datetime       | not null         |
 | updatedAt      | datetime       | not null         |
