@@ -10,44 +10,34 @@
 | updatedAt      | datetime       | not null         |
 
 
-# Developers
+# Event
 | column name | data type |  details               |
 |-------------|-----------|------------------------|
 | id          | integer   | not null, PK           |
-| name        | string    | not null               |
-| icon        | string    | not null               |
-| bio         | text      | not null               |
-| userId      | integer   | not null, FK(User)     |
-| city        | string    | not null               |
-| state       | string    | not null               |
+| eventName        | string(100)    | not null, unique               |
+| location        | string(100)    | not null               |
+| length         | integer      | not null               |
+| startTime      | dateTime   | not null     |
+| description        | text    | not null               |
 | createdAt   | datetime  | not null               |
 | updatedAt   | datetime  | not null               |
 
 
-# Reviews
+# Comments
 | column name | data type |  details               |
 |-------------|-----------|------------------------|
 | id          | integer   | not null, PK           |
 | body        | text      | not null               |
 | userId      | integer   | not null, FK(User)     |
-| developerId | integer   | not null, FK(Developer)|
-| rating      | integer   | not null               |
+| eventId | integer   | not null, FK(Developer)|
 | createdAt   | datetime  | not null               |
 | updatedAt   | datetime  | not null               |
 
 
-# Skills
+# Attending
 | column name | data type |  details               |
 |-------------|-----------|------------------------|
-| id          | integer   | not null, PK           |
-| name        | text      | not null               |
+| userId          | integer   | not null, PK, FK(user)          |
+| eventId       | integer      | not null, PK, FK(event)              |
 | createdAt   | datetime  | not null               |
 | updatedAt   | datetime  | not null               |
-
-# DevSkills
-| column name | data type |  details                   |
-|-------------|-----------|----------------------------|
-| developerId | integer   | not null, PK, FK(Developer |
-| skillId     | integer   | not null, PK, FK(Skill)    |
-| createdAt   | datetime  | not null                   |
-| updatedAt   | datetime  | not null                   |
