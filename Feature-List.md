@@ -28,6 +28,3 @@ deVelp is yelp for developers!
 
 ### 4. Map
  * Google maps implementation. View of developers near location
-
-### 5. User Profile Page (Bonus)
- * Basic user profile information. Full CRUD
